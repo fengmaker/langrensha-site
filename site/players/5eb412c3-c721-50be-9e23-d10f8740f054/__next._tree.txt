@@ -1,0 +1,6 @@
+:HL["/langrensha-site/_next/static/chunks/32ur48oj0w0vu.css","style"]
+:HL["/langrensha-site/_next/static/chunks/1or0ej2ejr3ky.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"__static__","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"players","h":96,"c":"$Q2"}]]
+0:{"b":"4A5EozeQRrv8Te2FiymW0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
