@@ -3,4 +3,4 @@
 :HL["/langrensha-site/_next/static/chunks/08o_37fgvsxa3.css","style"]
 :HL["/langrensha-site/art/cover-archive.webp","image",{"fetchPriority":"high"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"Ktvq70ljdmxSFKdVspePW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"lYCQSe1K-5BGBmtf2dyiH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
