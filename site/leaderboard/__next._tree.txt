@@ -1,5 +1,6 @@
-:HL["/langrensha-site/_next/static/chunks/32ur48oj0w0vu.css","style"]
-:HL["/langrensha-site/_next/static/chunks/2r3i3c2hwf7ya.css","style"]
+:HL["/langrensha-site/_next/static/chunks/3d7dxp88928d5.css","style"]
+:HC["/",""]
+:HL["/langrensha-site/_next/static/chunks/3jxwx6on4i_2_.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"leaderboard","h":96,"c":"$Q2"}]]
-0:{"b":"l5Ti0FMDsw3YiyIyBdZY9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Ktvq70ljdmxSFKdVspePW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
