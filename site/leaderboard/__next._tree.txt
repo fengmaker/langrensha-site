@@ -3,4 +3,4 @@
 :HL["/langrensha-site/_next/static/chunks/3jxwx6on4i_2_.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"leaderboard","h":96,"c":"$Q2"}]]
-0:{"b":"IAuMsRe6oeRhRl9iMlRe9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"DP7O89vv1NdBxoOW_9xKn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
