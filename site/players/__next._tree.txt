@@ -1,6 +1,6 @@
-:HL["/langrensha-site/_next/static/chunks/3d7dxp88928d5.css","style"]
+:HL["/langrensha-site/_next/static/chunks/1l667dvoetwa0.css","style"]
 :HC["/",""]
-:HL["/langrensha-site/_next/static/chunks/3xk8dw1zll5zj.css","style"]
+:HL["/langrensha-site/_next/static/chunks/1h87eur-deobx.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"players","h":96,"c":"$Q2"}]]
-0:{"b":"DP7O89vv1NdBxoOW_9xKn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BarhL8RUNNRyGy9Rj1MUt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
