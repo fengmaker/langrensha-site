@@ -1,4 +1,4 @@
 :HL["/langrensha-site/_next/static/chunks/1l667dvoetwa0.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"BarhL8RUNNRyGy9Rj1MUt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"xKDC0JTCYUtwy0P7T8MZN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
